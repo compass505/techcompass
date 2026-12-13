@@ -30,7 +30,7 @@ OPENAI_API_KEY=your_api_key_here
 任意:
 
 ```env
-OPENAI_MODEL=gpt-5-mini
+OPENAI_MODEL=gpt-6-luna
 ```
 
 MySQL版を使う場合のみ:
@@ -121,7 +121,7 @@ GitHub Actionsの定期実行は遅延またはドロップされる可能性が
 
 ワークフロー内の既定モデル:
 
-- `OPENAI_MODEL=gpt-5-mini`
+- `OPENAI_MODEL=gpt-6-luna`
 
 ## 5. GitHub Pages公開
 

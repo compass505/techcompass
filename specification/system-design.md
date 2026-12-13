@@ -212,7 +212,7 @@ sequenceDiagram
 モデル:
 
 - 環境変数 `OPENAI_MODEL` がある場合はその値
-- 未設定時は `gpt-5-mini`
+- 未設定時は `gpt-6-luna`
 
 ## 8. セキュリティ方針
 
