@@ -122,7 +122,7 @@ def select_and_summarize_news(news_items):
         raise RuntimeError(".env または環境変数に OPENAI_API_KEY を設定してください。")
 
     client = OpenAI(api_key=api_key)
-    model = os.environ.get("OPENAI_MODEL", "gpt-5-mini")
+    model = os.environ.get("OPENAI_MODEL", "gpt-6-luna")
     news_json = json.dumps(news_items, ensure_ascii=False, indent=2)
 
     prompt = f"""
