@@ -1,5 +1,15 @@
 [
   {
+    "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+    "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+    "summary": "AnthropicがAIによる研究自動化のリスク評価を引き上げた。\n再帰的自己改善（RSI）によるAI能力の急加速を扱う論文も公開した。",
+    "importance": 2,
+    "category": "AI",
+    "reason": "AIの能力向上と安全性をめぐる論点を追ううえで参考になるが、影響は現時点で限定的。",
+    "published_at": "2026-12-13 07:57:07",
+    "created_at": "2026-12-14 14:42:06"
+  },
+  {
     "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
     "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
     "summary": "OpenAIがGPT-6.3 Astraをリリース。動画・音声を直接理解でき、同じ料金でGPT-6.2の約3倍利用できるという。",
@@ -907,16 +917,6 @@
     "category": "セキュリティ",
     "reason": "主要ドメイン事業者での侵害で利用者影響と巨額の補償が発生。インフラ信頼性と企業責任の観点で重要。",
     "published_at": "2026-11-13 18:17:23",
-    "created_at": "2026-11-14 06:27:03"
-  },
-  {
-    "title": "「Qoo10」不正アクセス、個人情報漏えい　「住所の地理座標」や「身体的特徴」も対象の可能性",
-    "url": "https://www.itmedia.co.jp/news/article/2611/13/2000003186/",
-    "summary": "ECサイト「Qoo10」で不正アクセスが発生し、個人情報が漏えいした可能性。住所の地理座標や身体的特徴なども含まれる恐れがあると報告。",
-    "importance": 3,
-    "category": "セキュリティ",
-    "reason": "消費者のセンシティブな個人情報が含まれる漏えいで、プライバシー影響と利用者対応の必要性が高いため。",
-    "published_at": "2026-11-13 13:31:03",
     "created_at": "2026-11-14 06:27:03"
   },
   {
@@ -3788,26 +3788,6 @@
     "reason": "主要企業間の摩擦と規制介入が示され、AIビジネスや競争環境、政策に広く影響しうるため",
     "published_at": "2026-06-14 18:20:00",
     "created_at": "2026-06-15 01:48:10"
-  },
-  {
-    "title": "「Claude Fable 5」「Mythos 5」全面停止　米政府の指令により　Anthropicは早期復旧を宣言",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/13/news026.html",
-    "summary": "米政府の指令でAnthropicの主要モデル『Claude Fable 5』『Mythos 5』が全面停止。Anthropicは早期復旧を表明しており、理由と今後の規制・運用対応が注目される。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "政府介入による主要LLMの停止はAIサービスの可用性と規制・安全の議論に直接影響するため業界的に重要。",
-    "published_at": "2026-06-13 10:50:00",
-    "created_at": "2026-06-14 01:50:57"
-  },
-  {
-    "title": "SpaceX、NASDAQに上場――公開価格135ドル、初日終値は約19％高で約12兆円調達",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/13/news024.html",
-    "summary": "SpaceXがNASDAQに上場。公開価格135ドル、初日は約19%高で、報道では約12兆円規模の調達となった。宇宙ビジネスと資本市場に大きな影響を与える上場だ。",
-    "importance": 4,
-    "category": "ビジネス",
-    "reason": "大規模な上場は宇宙産業の資金調達環境や競争構造、投資マネーの流れに広範な影響を及ぼすため重要。",
-    "published_at": "2026-06-13 06:34:00",
-    "created_at": "2026-06-14 01:50:57"
   },
   {
     "title": "トランプ米大統領、AI安全保障に関する大統領令に署名　最先端モデルを公開30日前に政府が検査可能に",
