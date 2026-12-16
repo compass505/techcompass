@@ -1,5 +1,55 @@
 [
   {
+    "title": "The New York Times、GoogleとAIコンテンツ契約　AI製品に記事を提供",
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
+    "summary": "The New York TimesがGoogleと契約し、AI製品に記事を提供する。大手報道機関とAI企業によるコンテンツ利用の新たな動きとなる。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "報道コンテンツのAI利用を巡る大手企業間の提携で、業界のライセンス動向に関わるため。",
+    "published_at": "2026-12-16 10:39:36",
+    "created_at": "2026-12-17 07:39:37"
+  },
+  {
+    "title": "不正アクセスで停止の「お名前.com」「ConoHa WING」サーバ再開遅延　データ閲覧の恐れも……ユーザーに不満",
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004067/",
+    "summary": "不正アクセスを受けた「お名前.com」「ConoHa WING」のサーバ再開が遅れている。利用者データが閲覧された恐れもあり、サービス停止と情報管理の両面で影響が出ている。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "利用者の多いホスティングサービスで発生し、サービス継続やデータ保護に関わるため。",
+    "published_at": "2026-12-16 10:17:25",
+    "created_at": "2026-12-17 07:39:37"
+  },
+  {
+    "title": "SaaS管理「ジョーシス」不正アクセス、コロプラで二次被害　認証情報悪用され社内ファイル名流出",
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004065/",
+    "summary": "ジョーシスへの不正アクセスに関連し、コロプラで認証情報が悪用され、社内ファイル名が流出した。SaaS管理サービスを起点とする二次被害が確認された。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "SaaS経由で顧客企業に被害が広がるリスクを示す事例のため。",
+    "published_at": "2026-12-16 08:39:37",
+    "created_at": "2026-12-17 07:39:37"
+  },
+  {
+    "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘　Anthropic、OpenAI、Metaが対処",
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
+    "summary": "ロシアの組織がAIを悪用し、偽求人を通じてウクライナの戦場へ人々を勧誘した。Anthropic、OpenAI、Metaが対処に動いた。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "生成AIが戦争に関わる勧誘や情報工作に悪用される実態を示すため。",
+    "published_at": "2026-12-16 07:37:30",
+    "created_at": "2026-12-17 07:39:37"
+  },
+  {
+    "title": "トレンドマイクロ、パートナー向けサイトのパスワード漏洩　.NET Framework脆弱性「NemesIIS」悪用され",
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004061/",
+    "summary": "トレンドマイクロのパートナー向けサイトでパスワードが漏えいした。.NET Frameworkの脆弱性「NemesIIS」が悪用されたという。",
+    "importance": 2,
+    "category": "セキュリティ",
+    "reason": "脆弱性の悪用による認証情報漏えいであり、企業のサイト運用や脆弱性対策の参考になるため。",
+    "published_at": "2026-12-16 06:55:52",
+    "created_at": "2026-12-17 07:39:37"
+  },
+  {
     "title": "国民・玉木氏、フロンティアAIは「人間の手に負えない」　核物質と同様の国際管理を提唱",
     "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004048/",
     "summary": "国民民主党の玉木雄一郎氏が、フロンティアAIを核物質にたとえ、国際管理の必要性を提唱した。実際の政策決定ではないが、AIガバナンスを巡る議論の動きとして注目される。",
@@ -3828,26 +3878,6 @@
     "reason": "巨大買収がAI開発エコシステムと競争構造に大きな影響を与える可能性があるため。",
     "published_at": "2026-06-17 08:28:00",
     "created_at": "2026-06-18 03:00:24"
-  },
-  {
-    "title": "SBGとOpenAI、AIで脆弱性診断「Patching as a Service」提供　まずは日本の重要インフラ向けに",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/16/news115.html",
-    "summary": "ソフトバンクグループとOpenAIがAIを用いた脆弱性診断・修正サービス「Patching as a Service」を発表。まずは日本の重要インフラ事業者を対象に提供を開始する。サイバーセキュリティ運用の自動化・外部委託化が進む可能性がある。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "主要企業とOpenAIの提携で、重要インフラ向けの脆弱性対応をAIで外部提供する点はセキュリティ運用と市場構造に広く影響するため。",
-    "published_at": "2026-06-16 18:05:00",
-    "created_at": "2026-06-17 03:59:28"
-  },
-  {
-    "title": "三菱の家電にWi-Fi脆弱性、エアコンや冷蔵庫、炊飯器など広範囲　ユーザーに対応求める",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/16/news066.html",
-    "summary": "三菱のエアコン、冷蔵庫、炊飯器など複数家電にWi‑Fi関連の脆弱性が見つかり、メーカーがユーザーに対策を呼びかけている。家庭内IoT機器のセキュリティリスクが再び浮上した形だ。",
-    "importance": 4,
-    "category": "セキュリティ",
-    "reason": "多数の消費者向け家電にまたがる脆弱性で影響範囲が広く、ユーザー対応と製品セキュリティの議論を促すため高重要と判断。",
-    "published_at": "2026-06-16 10:10:00",
-    "created_at": "2026-06-17 03:59:28"
   },
   {
     "title": "トランプ米大統領、AI安全保障に関する大統領令に署名　最先端モデルを公開30日前に政府が検査可能に",
