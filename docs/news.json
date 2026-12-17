@@ -1,5 +1,55 @@
 [
   {
+    "title": "伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい　顧客システムに侵入試みた形跡も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004154/",
+    "summary": "CTCのクラウドサービスで認証情報が漏えいし、顧客システムへの侵入を試みた形跡が見つかった。",
+    "importance": 3,
+    "category": "クラウド",
+    "reason": "クラウド事業者から顧客環境への波及が疑われ、委託先管理や認証情報保護の判断に関わる。",
+    "published_at": "2026-12-17 18:48:23",
+    "created_at": "2026-12-18 04:46:45"
+  },
+  {
+    "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる　シャドバやコドモン、図書館や消防サイトも",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
+    "summary": "PHPの緊急脆弱性を受け、ゲームや自治体・公共サービスなどが一時停止。幅広いシステムに影響が及んでいる。",
+    "importance": 4,
+    "category": "セキュリティ",
+    "reason": "広範なサービスに影響する緊急脆弱性で、運用者・利用者双方に関係する。",
+    "published_at": "2026-12-17 18:23:31",
+    "created_at": "2026-12-18 04:46:45"
+  },
+  {
+    "title": "ピザハット、顧客データ407万件漏えい　カード番号の下4桁と有効期限も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004131/",
+    "summary": "ピザハットで顧客データ約407万件が漏えい。カード番号の下4桁や有効期限も含まれていた。",
+    "importance": 3,
+    "category": "セキュリティ",
+    "reason": "漏えい規模が大きく、決済情報の一部を含むため利用者への注意喚起に価値がある。",
+    "published_at": "2026-12-17 13:22:34",
+    "created_at": "2026-12-18 04:46:45"
+  },
+  {
+    "title": "Google、学校や保護者が検索の「AIモード」をオフ可能に　FTCと10億ドルで和解",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004101/",
+    "summary": "GoogleがFTCとの和解を受け、学校や保護者が検索のAIモードを無効にできるようにする。",
+    "importance": 3,
+    "category": "法規制",
+    "reason": "巨額の和解と学校・保護者向けの設定変更が、AI機能の提供やプライバシー対応に影響する。",
+    "published_at": "2026-12-17 07:28:11",
+    "created_at": "2026-12-18 04:46:45"
+  },
+  {
+    "title": "Google、サイバー防御特化の「Gemini Titanium」発表　48時間で100件超の未知の脆弱性を発見",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+    "summary": "Googleがサイバー防御向けAI「Gemini Titanium」を発表。48時間で100件超の未知の脆弱性を発見したという。",
+    "importance": 3,
+    "category": "AI",
+    "reason": "AIによる脆弱性発見の能力と、今後のサイバー防御への活用を示す動き。",
+    "published_at": "2026-12-17 06:44:56",
+    "created_at": "2026-12-18 04:46:45"
+  },
+  {
     "title": "The New York Times、GoogleとAIコンテンツ契約　AI製品に記事を提供",
     "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
     "summary": "The New York TimesがGoogleと契約し、AI製品に記事を提供する。大手報道機関とAI企業によるコンテンツ利用の新たな動きとなる。",
@@ -3868,16 +3918,6 @@
     "reason": "大手自動運転事業者の安全関連の制限とリコールは業界・規制に影響するため優先選出。",
     "published_at": "2026-06-19 10:36:00",
     "created_at": "2026-06-20 02:27:58"
-  },
-  {
-    "title": "SpaceX、AIコーディングの「Cursor」を600億ドルで買収　上場直後の巨額投資",
-    "url": "https://www.itmedia.co.jp/news/articles/2606/17/news066.html",
-    "summary": "SpaceXがAIコーディングツール「Cursor」を約600億ドルで買収。上場直後に巨額投資を行ったという報道。AI開発ツールと宇宙系大手という異色の組み合わせは業界再編の契機になり得る。",
-    "importance": 4,
-    "category": "AI",
-    "reason": "巨大買収がAI開発エコシステムと競争構造に大きな影響を与える可能性があるため。",
-    "published_at": "2026-06-17 08:28:00",
-    "created_at": "2026-06-18 03:00:24"
   },
   {
     "title": "トランプ米大統領、AI安全保障に関する大統領令に署名　最先端モデルを公開30日前に政府が検査可能に",
