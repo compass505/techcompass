@@ -1,5 +1,25 @@
 [
   {
+    "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
+    "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+    "summary": "Google DeepMindのAI安全性研究責任者が退社し、AI開発が重大事故を招くリスクを警告。開発の減速を訴えた。",
+    "importance": 2,
+    "category": "AI",
+    "reason": "主要AI企業の安全性研究者による警告で、AI開発のリスクを考える材料になる。",
+    "published_at": "2026-12-20 08:17:45",
+    "created_at": "2026-12-21 04:22:29"
+  },
+  {
+    "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
+    "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+    "summary": "AnthropicがClaudeを使ったLLM研究を制限する方針。安全対策の必要性と、研究や競争への影響が議論になっている。",
+    "importance": 2,
+    "category": "AI",
+    "reason": "主要AIサービスの利用制限が、研究環境やAI企業間の競争に与える影響を追う価値がある。",
+    "published_at": "2026-12-20 07:32:15",
+    "created_at": "2026-12-21 04:22:29"
+  },
+  {
     "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
     "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
     "summary": "OpenAIが、視覚・音声・会話を同時に処理する「GPT-Live-1.2」を発表。音声通話サービス「dot」にも採用された。",
@@ -278,16 +298,6 @@
     "reason": "広範な組織のサービスに影響し、期限のある実務対応が必要です。",
     "published_at": "2026-12-14 08:55:41",
     "created_at": "2026-12-15 21:03:33"
-  },
-  {
-    "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
-    "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
-    "summary": "AnthropicがAIによる研究自動化のリスク評価を引き上げた。\n再帰的自己改善（RSI）によるAI能力の急加速を扱う論文も公開した。",
-    "importance": 2,
-    "category": "AI",
-    "reason": "AIの能力向上と安全性をめぐる論点を追ううえで参考になるが、影響は現時点で限定的。",
-    "published_at": "2026-12-13 07:57:07",
-    "created_at": "2026-12-14 14:42:06"
   },
   {
     "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
